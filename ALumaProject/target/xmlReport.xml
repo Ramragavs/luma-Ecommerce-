@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="55.02" tests="1" skipped="0" failures="0" errors="0">
+<testcase classname="Luna E-commerce Website" name="Given Valid login credintials" time="54.382">
+<system-out><![CDATA[
+Given Select a product......................................................passed
+When Add those products to cart.............................................passed
+Then Select those amounts...................................................passed
+And Proceed to check out....................................................passed
+]]></system-out>
+</testcase>
+</testsuite>
